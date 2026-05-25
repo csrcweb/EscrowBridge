@@ -1,0 +1,9 @@
+﻿node_modules/
+contracts/.env
+contracts/artifacts/
+contracts/cache/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+frontend/dist/
