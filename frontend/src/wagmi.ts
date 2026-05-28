@@ -14,3 +14,5 @@ export const wagmiConfig = getDefaultConfig({
   chains: [arcTestnet],
   ssr: false,
 });
+
+export const config = wagmiConfig;
